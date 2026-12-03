@@ -1,16 +1,19 @@
-def f(t, a, b=0):
-    if t == 1:
-        return 3.14159 * a * a
-    elif t == 2:
-        return a * b
-    elif t == 3:
-        return 0.5 * a * b
-    else:
-        return 0
+import math
 
-r1 = f(1, 5)
-print("area", r1)
-r2 = f(2, 4, 6)
-print("area", r2)
-r3 = f(3, 3, 8)
-print("area", r3)
+
+def area_circulo(radio):
+    return math.pi * radio ** 2
+
+
+def area_rectangulo(base, altura):
+    return base * altura
+
+
+def area_triangulo(base, altura):
+    return base * altura / 2
+
+
+if __name__ == "__main__":
+    print(f"Área del círculo (radio 5): {area_circulo(5):.2f}")
+    print(f"Área del rectángulo (4 x 6): {area_rectangulo(4, 6):.2f}")
+    print(f"Área del triángulo (3 x 8): {area_triangulo(3, 8):.2f}")
